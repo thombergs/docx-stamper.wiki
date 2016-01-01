@@ -6,6 +6,6 @@ By default, Date objects are formatted "dd.MM.yyyy" when an expression in the te
 
 ```java
 DocxStamper stamper = new DocxStamper();
-stamper.getTypeResolverRegistry().registerTypeResolver(
-    new DateResolver("yyyy-MM-dd HH:mm"));
+stamper.getTypeResolverRegistry()
+  .registerTypeResolver(new DateResolver("yyyy-MM-dd HH:mm"));
 ```
