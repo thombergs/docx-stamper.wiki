@@ -1,7 +1,7 @@
 In main folder run the following command:
 
 ```
-mvn versions:set -DnewVersion=NEW_VERSION** to update the version
+mvnw versions:set -DnewVersion=NEW_VERSION** to update the version
 ```
 Check in everything.
 
@@ -11,7 +11,7 @@ Create a settings.xml with your sonatype username and password (see article in l
 
 Run
 ```
-mvn clean deploy -Dgpg.passphrase=YOUR_GPG_PASSPHRASE -s settings.xml -DperformRelease=true
+mvnw clean deploy -Dgpg.passphrase=YOUR_GPG_PASSPHRASE -s settings.xml -DperformRelease=true
 ```
 to deploy the artifacts to a staging repository on sonatype nexus.
 
